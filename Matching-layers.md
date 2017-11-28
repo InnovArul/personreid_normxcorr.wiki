@@ -9,4 +9,4 @@ Each 5x5 neighbourhood of a pixel at (i, j) from the top-branch feature map is c
 
 ![](https://github.com/InnovArul/personreid_normxcorr/blob/master/docs/pics/cin.png)
 
-Each pixel at (i, j) from the top-branch feature map is subtracted from 5x5 neighbourhood of the pixel located at (i, j) from the bottom-branch feature map. Hence, we get 25 feature match values for the pixel at (i, j).
+Each pixel at (i, j) from the top-branch feature map is subtracted from every pixel value of 5x5 neighbourhood of the pixel located at (i, j) from the bottom-branch feature map. Hence, we get 25 feature match values for the pixel at (i, j).
