@@ -11,7 +11,7 @@ Follow the steps below:
 
 If everything goes well, there will be 4 folders (**"labeled", "labeled_testsets", "detected", "detected_testsets"**) available in "datasets/cuhk03" folder.
 
-###CUHK01 Test100
+### CUHK01 Test100
 
 `cd` to the folder `datasets/cuhk01_test100`
 
@@ -23,7 +23,7 @@ Follow the steps below:
 
 If everything goes well, there will be 2 folders (**"train", "test"**) available in "datasets/cuhk01_test100" folder.
 
-###CUHK01 Test486
+### CUHK01 Test486
 
 `cd` to the folder `datasets/cuhk01_test486`
 
@@ -35,7 +35,7 @@ Follow the steps below:
 
 If everything goes well, there will be 2 folders (**"train", "test"**) available in "datasets/cuhk01_test486" folder.
 
-###QMULGRID
+### QMULGRID
 
 `cd` to the folder `datasets/qmulgrid`
 
